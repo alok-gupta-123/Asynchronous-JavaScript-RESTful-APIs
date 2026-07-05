@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="weather-card">
+
+        <h1>
+            <i class="fa-solid fa-cloud-sun"></i>
+            Weather Dashboard
+        </h1>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+
+        <!-- Loading -->
+
+        <div id="loader" class="loader hidden"></div>
+
+        <!-- Error -->
+
+        <p id="errorMessage" class="error hidden"></p>
+
+        <!-- Weather Information -->
+
+        <div id="weatherResult" class="weather-info hidden">
+
+            <div class="weather-top">
+
+                <h2 id="cityName">City</h2>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather Icon"
+                >
+
+            </div>
+
+            <h3 id="temperature">0°C</h3>
+
+            <p id="description">
+                Weather Description
+            </p>
+
+            <div class="details">
+
+                <div class="detail-card">
+
+                    <i class="fa-solid fa-temperature-half"></i>
+
+                    <span>Feels Like</span>
+
+                    <p id="feelsLike">0°C</p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <i class="fa-solid fa-droplet"></i>
+
+                    <span>Humidity</span>
+
+                    <p id="humidity">0%</p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <i class="fa-solid fa-wind"></i>
+
+                    <span>Wind</span>
+
+                    <p id="wind">0 km/h</p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <i class="fa-solid fa-gauge-high"></i>
+
+                    <span>Pressure</span>
+
+                    <p id="pressure">0 hPa</p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    <span>Visibility</span>
+
+                    <p id="visibility">0 km</p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                    <span>Date</span>
+
+                    <p id="date"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
